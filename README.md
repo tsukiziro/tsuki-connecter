@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://github.com/tsukiziro/tsuki-connecter/releases/latest">
-    <img src="https://img.shields.io/badge/Download-v2.0.5-a78bfa?style=for-the-badge" alt="Download v2.0.5" />
+    <img src="https://img.shields.io/badge/Download-v2.1.0-a78bfa?style=for-the-badge" alt="Download v2.1.0" />
   </a>
   <img src="https://img.shields.io/badge/Windows-Setup%20EXE-38bdf8?style=for-the-badge" alt="Windows" />
   <img src="https://img.shields.io/badge/Android-APK%208%2B-34d399?style=for-the-badge" alt="Android" />
@@ -38,32 +38,33 @@ Grab the latest installers from the **[Releases](https://github.com/tsukiziro/ts
 
 | Platform | Installer / Package | Notes |
 | :--- | :--- | :--- |
-| **Windows** | `TsukiConnecter-Setup-2.0.5.exe` *(or portable `TsukiConnecter.exe`)* | Requires Node.js LTS installed on Windows |
-| **Android** | `TsukiConnecter.apk` (`v2.0.5`) | Android 8.0+ • Supports background sync & Quick Settings Tile |
+| **Windows** | `TsukiConnecter-Setup-2.1.0.exe` *(or portable `TsukiConnecter.exe`)* | Requires Node.js LTS installed on Windows |
+| **Android** | `TsukiConnecter.apk` (`v2.1.0`) | Android 8.0+ • Background sync, Quick Tile & Notification Mirror |
 
 ---
 
 ## ✨ Features
 
-- **🚀 Up to 20 GB Superfast Transfers**: Stream large movies, multi-selected media, and full folders (`4 MB` PC disk buffers, `512 KB` Android buffers, `TCP_NODELAY`, and Android `WIFI_MODE_FULL_HIGH_PERF` lock) with **0 mobile internet usage**.
-- **⏸️ Pause, Resume & Cancel + Live Speed (`MB/s`)**: Real-time percentage progress bars and speed readout in both Desktop & Mobile UI — plus live **`%` + Pause / Cancel** controls right on the **Android notification card**.
-- **📥 Automatic Background Receive**: Files shared from PC automatically stream into Android's Received folder (`Downloads/TsukiConnecter/Received` or your custom folder) even when the app is minimized or the screen is locked, with live `→ Phone` progress on Desktop.
-- **📡 Hotspot Auto-Discovery + PIN Pair**: Connect your PC to your phone's hotspot or shared Wi-Fi, tap your **PC's name** under Quick Connect on Android, and enter the 4-digit PIN shown on PC.
-- **📋 0-Click Live Clipboard Sync**: Copy on PC (`Ctrl+C`) or Android and sync across connected devices instantaneously.
-- **🔐 Encrypted Tsuki Code (`TSK-XXXX-...`)**: Pair via camera QR scan or Tsuki Code without exposing raw IP addresses.
-- **🪟 Windows Quick Tiles (`Ctrl + Alt + T`) & System Tray**: Toggle Auto-Sync, Ping Phone, Ghost Blur, Received Folder, or stop the background app cleanly from the tray.
-- **📱 Android Quick Settings Tile (`Tsuki Link`)**: Check connected devices and beam clipboard straight from Android's Control Center.
+- **⭐ Primary Device Auto-Connect**: Link your main PC and phone once as **Primary** — they reconnect automatically over Wi-Fi or Mobile Hotspot with **zero QR/PIN scanning**, while other devices still require pairing.
+- **🚀 Zero-Copy 20 GB Transfers + Pause/Resume**: Native PC file/folder picker streams up to **20 GB** directly from original folders (`0 GB` duplicate C: drive copy), auto-downloads to Android's Received folder in the background, and shows live **`%` + `MB/s` + Pause/Resume/Cancel** in UI & Android Notification.
+- **🔔 Phone Notifications & Auto-OTP Sync**: Mirror Android notifications straight to Desktop Hub and automatically copy **OTPs** to Windows Clipboard.
+- **📷 Screenshot & Image Clipboard Sync**: Take a screenshot on PC (`Win + Shift + S`) to sync it to Android's Live Clipboard feed, or send an image from Android directly to Windows Clipboard (`Ctrl + V`).
+- **🖱️ Wireless Touchpad, Keyboard & Power Controls**: Control your PC cursor, 2-finger scroll, clicks, keyboard typing, **Lock PC**, **Screen Off**, **Sleep**, and **Shutdown Timer** straight from Android's **Deck** tab.
+- **📋 0-Click Text Clipboard Sync**: Copy on PC (`Ctrl+C`) or Android and sync across connected devices instantaneously.
+- **🔐 Encrypted Tsuki Code (`TSK-XXXX-...`) & Windows Quick Tiles (`Ctrl + Alt + T`)**
 - **🔄 PC↔PC, Mobile↔Mobile Host Mode & Offline Bluetooth RFCOMM**
-- **🎛️ Live PC Telemetry, Media/Volume Deck, Shared Scratchpad, Chrome Tabs Remote & Synced Focus Timer**
+- **🌐 Chrome Tabs Remote, Live Telemetry, Shared Scratchpad & Synced Focus Timer**
 
 ---
 
 ## ⚡ Quick Setup
 
-1. **Install on Windows:** Run `TsukiConnecter-Setup-2.0.5.exe` and launch **Tsuki Connecter**.
+1. **Install on Windows:** Run `TsukiConnecter-Setup-2.1.0.exe` and launch **Tsuki Connecter**.
 2. **Install on Android:** Install `TsukiConnecter.apk` (or scan the QR code shown on the Desktop Hub).
-3. **Connect:** Connect PC and phone to the same Wi-Fi or your phone's **Mobile Hotspot**, tap your PC name under **Quick Connect**, and enter the **4-digit PC PIN** (or scan the QR code).
-4. **0-Click Auto Clipboard *(Android 13+)*:** Open **Phone Settings → Apps → Tsuki Connecter → `⋮` / bottom → Allow restricted settings**, then enable **Tsuki Auto-Sync** under Accessibility.
+3. **Connect:** Connect PC and phone to the same Wi-Fi or your phone's **Mobile Hotspot**, tap your PC name under **Quick Connect**, and enter the **4-digit PC PIN** once *(it auto-links as your Primary Device for future auto-connect!)*.
+4. **0-Click Clipboard & OTP *(Android Settings)*:**
+   - Enable **Tsuki Auto-Sync** in Accessibility *(Android 13+: first allow **Restricted Settings** under App Info)*.
+   - Enable **Tsuki Notifications & OTP** under Notification Access to mirror notifications & OTPs to PC.
 
 ---
 
