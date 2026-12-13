@@ -1,11 +1,11 @@
-# Tsuki Connecter (v2.0.4)
+# Tsuki Connecter (v2.0.5)
 
 Real-time local bridge connecting **Windows PC ↔ Android**, **PC ↔ PC**, and **Mobile ↔ Mobile** over Wi-Fi / Mobile Hotspot (**0 mobile data**) and offline Bluetooth.
 
 ## Downloads
 Check the **[Releases](https://github.com/tsukiziro/tsuki-connecter/releases/latest)** page for the latest installers:
-- **Windows:** `TsukiConnecter-Setup-2.0.4.exe` (or portable `TsukiConnecter.exe`) — *Requires Node.js LTS on Windows*
-- **Android:** `TsukiConnecter.apk` (`v2.0.4`)
+- **Windows:** `TsukiConnecter-Setup-2.0.5.exe` (or portable `TsukiConnecter.exe`) — *Requires Node.js LTS on Windows*
+- **Android:** `TsukiConnecter.apk` (`v2.0.5`)
 
 ## Features
 - **Up to 20 GB Superfast Transfers**: High-throughput streaming (`4 MB` PC disk buffers, `512 KB` Android buffers + `WIFI_MODE_FULL_HIGH_PERF` lock) for large movies, folders, and multi-selected files with **0 mobile data**.
