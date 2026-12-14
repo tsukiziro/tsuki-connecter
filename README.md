@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://github.com/tsukiziro/tsuki-connecter/releases/latest">
-    <img src="https://img.shields.io/badge/Download-v2.2.2-a78bfa?style=for-the-badge" alt="Download v2.2.2" />
+    <img src="https://img.shields.io/badge/Download-v2.2.3-a78bfa?style=for-the-badge" alt="Download v2.2.3" />
   </a>
   <img src="https://img.shields.io/badge/Windows-Setup%20EXE-38bdf8?style=for-the-badge" alt="Windows" />
   <img src="https://img.shields.io/badge/Android-APK%208%2B-34d399?style=for-the-badge" alt="Android" />
@@ -38,8 +38,8 @@ Grab the latest installers from the **[Releases](https://github.com/tsukiziro/ts
 
 | Platform | Installer / Package | Notes |
 | :--- | :--- | :--- |
-| **Windows** | `TsukiConnecter-Setup-2.2.2.exe` *(or portable `TsukiConnecter.exe`)* | **100% Standalone** — No Node.js or extra setup needed |
-| **Android** | `TsukiConnecter.apk` (`v2.2.2`) | Android 8.0+ • Background sync, Quick Tile, Cinema Stream & Reply |
+| **Windows** | `TsukiConnecter-Setup-2.2.3.exe` *(or portable `TsukiConnecter.exe`)* | **100% Standalone** — No Node.js or extra setup needed |
+| **Android** | `TsukiConnecter.apk` (`v2.2.3`) | Android 8.0+ • Background sync, Quick Tile, Cinema Stream & Reply |
 
 ---
 
@@ -63,7 +63,7 @@ Grab the latest installers from the **[Releases](https://github.com/tsukiziro/ts
 
 ## ⚡ Quick Setup
 
-1. **Install on Windows:** Run `TsukiConnecter-Setup-2.2.2.exe` and launch **Tsuki Connecter**.
+1. **Install on Windows:** Run `TsukiConnecter-Setup-2.2.3.exe` and launch **Tsuki Connecter**.
 2. **Install on Android:** Install `TsukiConnecter.apk` (or scan the QR code shown on the Desktop Hub).
 3. **Connect:** Connect PC and phone to the same Wi-Fi or your phone's **Mobile Hotspot**, tap your PC name under **Quick Connect**, and enter the **4-digit PC PIN** once *(it auto-links as your Primary Device for future auto-connect!)*.
 4. **0-Click Clipboard & OTP *(Android Settings)*:**
