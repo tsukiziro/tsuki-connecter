@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://github.com/tsukiziro/tsuki-connecter/releases/latest">
-    <img src="https://img.shields.io/badge/Download-v2.1.0-a78bfa?style=for-the-badge" alt="Download v2.1.0" />
+    <img src="https://img.shields.io/badge/Download-v2.1.1-a78bfa?style=for-the-badge" alt="Download v2.1.1" />
   </a>
   <img src="https://img.shields.io/badge/Windows-Setup%20EXE-38bdf8?style=for-the-badge" alt="Windows" />
   <img src="https://img.shields.io/badge/Android-APK%208%2B-34d399?style=for-the-badge" alt="Android" />
@@ -38,8 +38,8 @@ Grab the latest installers from the **[Releases](https://github.com/tsukiziro/ts
 
 | Platform | Installer / Package | Notes |
 | :--- | :--- | :--- |
-| **Windows** | `TsukiConnecter-Setup-2.1.0.exe` *(or portable `TsukiConnecter.exe`)* | Requires Node.js LTS installed on Windows |
-| **Android** | `TsukiConnecter.apk` (`v2.1.0`) | Android 8.0+ • Background sync, Quick Tile & Notification Mirror |
+| **Windows** | `TsukiConnecter-Setup-2.1.1.exe` *(or portable `TsukiConnecter.exe`)* | Requires Node.js LTS installed on Windows |
+| **Android** | `TsukiConnecter.apk` (`v2.1.1`) | Android 8.0+ • Background sync, Quick Tile & Notification Mirror |
 
 ---
 
@@ -52,14 +52,15 @@ Grab the latest installers from the **[Releases](https://github.com/tsukiziro/ts
 - **🖱️ Wireless Touchpad, Keyboard & Power Controls**: Control your PC cursor, 2-finger scroll, clicks, keyboard typing, **Lock PC**, **Screen Off**, **Sleep**, and **Shutdown Timer** straight from Android's **Deck** tab.
 - **📋 0-Click Text Clipboard Sync**: Copy on PC (`Ctrl+C`) or Android and sync across connected devices instantaneously.
 - **🔐 Encrypted Tsuki Code (`TSK-XXXX-...`) & Windows Quick Tiles (`Ctrl + Alt + T`)**
-- **🔄 PC↔PC, Mobile↔Mobile Host Mode & Offline Bluetooth RFCOMM**
+- **💻 Dedicated PC↔PC Quick Share**: Separate **PC↔PC** tab for Wi-Fi Peer connection & direct PC-to-PC sharing with synced live `%` + speed on both PCs, bidirectional **Pause/Cancel** from either side, and **Phone isolation** *(files stay PC-only unless you explicitly click `→ Phone`)*.
+- **🔄 PC↔PC Bidirectional Link, Mobile↔Mobile Host Mode & Offline Bluetooth RFCOMM**
 - **🌐 Chrome Tabs Remote, Live Telemetry, Shared Scratchpad & Synced Focus Timer**
 
 ---
 
 ## ⚡ Quick Setup
 
-1. **Install on Windows:** Run `TsukiConnecter-Setup-2.1.0.exe` and launch **Tsuki Connecter**.
+1. **Install on Windows:** Run `TsukiConnecter-Setup-2.1.1.exe` and launch **Tsuki Connecter**.
 2. **Install on Android:** Install `TsukiConnecter.apk` (or scan the QR code shown on the Desktop Hub).
 3. **Connect:** Connect PC and phone to the same Wi-Fi or your phone's **Mobile Hotspot**, tap your PC name under **Quick Connect**, and enter the **4-digit PC PIN** once *(it auto-links as your Primary Device for future auto-connect!)*.
 4. **0-Click Clipboard & OTP *(Android Settings)*:**
