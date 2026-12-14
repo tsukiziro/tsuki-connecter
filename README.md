@@ -38,7 +38,7 @@ Grab the latest installers from the **[Releases](https://github.com/tsukiziro/ts
 
 | Platform | Installer / Package | Notes |
 | :--- | :--- | :--- |
-| **Windows** | `TsukiConnecter-Setup-2.1.1.exe` *(or portable `TsukiConnecter.exe`)* | Requires Node.js LTS installed on Windows |
+| **Windows** | `TsukiConnecter-Setup-2.1.1.exe` *(or portable `TsukiConnecter.exe`)* | **100% Standalone** — No Node.js or extra setup needed |
 | **Android** | `TsukiConnecter.apk` (`v2.1.1`) | Android 8.0+ • Background sync, Quick Tile & Notification Mirror |
 
 ---
