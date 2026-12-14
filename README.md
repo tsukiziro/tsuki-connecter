@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://github.com/tsukiziro/tsuki-connecter/releases/latest">
-    <img src="https://img.shields.io/badge/Download-v2.2.1-a78bfa?style=for-the-badge" alt="Download v2.2.1" />
+    <img src="https://img.shields.io/badge/Download-v2.2.2-a78bfa?style=for-the-badge" alt="Download v2.2.2" />
   </a>
   <img src="https://img.shields.io/badge/Windows-Setup%20EXE-38bdf8?style=for-the-badge" alt="Windows" />
   <img src="https://img.shields.io/badge/Android-APK%208%2B-34d399?style=for-the-badge" alt="Android" />
@@ -38,8 +38,8 @@ Grab the latest installers from the **[Releases](https://github.com/tsukiziro/ts
 
 | Platform | Installer / Package | Notes |
 | :--- | :--- | :--- |
-| **Windows** | `TsukiConnecter-Setup-2.2.1.exe` *(or portable `TsukiConnecter.exe`)* | **100% Standalone** — No Node.js or extra setup needed |
-| **Android** | `TsukiConnecter.apk` (`v2.2.1`) | Android 8.0+ • Background sync, Quick Tile, Cinema Stream & Reply |
+| **Windows** | `TsukiConnecter-Setup-2.2.2.exe` *(or portable `TsukiConnecter.exe`)* | **100% Standalone** — No Node.js or extra setup needed |
+| **Android** | `TsukiConnecter.apk` (`v2.2.2`) | Android 8.0+ • Background sync, Quick Tile, Cinema Stream & Reply |
 
 ---
 
@@ -47,7 +47,7 @@ Grab the latest installers from the **[Releases](https://github.com/tsukiziro/ts
 
 - **🎬 Stream Phone Movies on PC (With Audio):** Browse Android Movies, Downloads, Photos & Music directly from PC and watch smoothly over Wi-Fi/Hotspot with full audio & timeline seeking (`HTTP 206 Range` Cinema Player + 1-click **Open in VLC / Media Player**).
 - **💬 Notification Quick Reply:** Reply to WhatsApp, Telegram & SMS notifications straight from PC Desktop Hub, plus automatic OTP copying.
-- **📂 Two-Way Wireless File Explorer:** Browse Phone storage from PC and browse PC drives (`C:\`, `D:\`, Downloads, Videos) from Android to pull any file wirelessly.
+- **📂 Two-Way Wireless File Explorer + Search & Preview:** Browse **OneDrive**, Phone `/sdcard` hierarchy, and PC drives (`C:\`, `D:\`, Downloads) with instant **`🔍 Search`**, **image preview (`👁️ View`)**, and **video streaming (`🎬 Watch`)** on *both* devices before downloading.
 - **⭐ Primary Device Auto-Connect**: Link your main PC and phone once as **Primary** — they reconnect automatically over Wi-Fi or Mobile Hotspot with **zero QR/PIN scanning**, while other devices still require pairing.
 - **🚀 Zero-Copy 20 GB Transfers + Pause/Resume**: Native PC file/folder picker streams up to **20 GB** directly from original folders (`0 GB` duplicate C: drive copy), auto-downloads to Android's Received folder in the background, and shows live **`%` + `MB/s` + Pause/Resume/Cancel** in UI & Android Notification.
 - **🔔 Phone Notifications & Auto-OTP Sync**: Mirror Android notifications straight to Desktop Hub and automatically copy **OTPs** to Windows Clipboard.
@@ -63,7 +63,7 @@ Grab the latest installers from the **[Releases](https://github.com/tsukiziro/ts
 
 ## ⚡ Quick Setup
 
-1. **Install on Windows:** Run `TsukiConnecter-Setup-2.2.1.exe` and launch **Tsuki Connecter**.
+1. **Install on Windows:** Run `TsukiConnecter-Setup-2.2.2.exe` and launch **Tsuki Connecter**.
 2. **Install on Android:** Install `TsukiConnecter.apk` (or scan the QR code shown on the Desktop Hub).
 3. **Connect:** Connect PC and phone to the same Wi-Fi or your phone's **Mobile Hotspot**, tap your PC name under **Quick Connect**, and enter the **4-digit PC PIN** once *(it auto-links as your Primary Device for future auto-connect!)*.
 4. **0-Click Clipboard & OTP *(Android Settings)*:**
